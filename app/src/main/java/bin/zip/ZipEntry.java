@@ -457,6 +457,7 @@ public class ZipEntry extends java.util.zip.ZipEntry implements Cloneable {
      * @deprecated since 1.7.
      * Use setCompressedSize directly.
      */
+    @Deprecated
     public void setComprSize(long size) {
         setCompressedSize(size);
     }
