@@ -99,6 +99,7 @@ public class ZipOutputStream extends FilterOutputStream {
      *
      * @deprecated use {@link #UFT8_NAMES_FLAG} instead
      */
+    @Deprecated
     public static final int EFS_FLAG = UFT8_NAMES_FLAG;
     /**
      * local file header signature
